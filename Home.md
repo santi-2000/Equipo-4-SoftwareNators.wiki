@@ -1,6 +1,6 @@
 # Welcome to the Equipo-4-SoftwareNators wiki!
 
-* Nadia Soto –
+* Nadia Soto – A01563655
 * Santiago Estrada – A01569193
 * Amada García – A01569104
 * Ismael Valenzuela –
