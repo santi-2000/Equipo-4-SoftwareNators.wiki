@@ -1,9 +1,9 @@
 # Welcome to the Equipo-4-SoftwareNators wiki!
 
-* Nadia Soto
-* Santiago Estrada
-* Amada García
-* Ismael Valenzuela
+* Nadia Soto –
+* Santiago Estrada –
+* Amada García – A01569104
+* Ismael Valenzuela –
 
 
 
@@ -19,6 +19,9 @@ Ser la empresa de software con mayor nivel de confianza entre al menos 20 empres
 ## VALORES:
 
 _Confiabilidad_: Cumplimos nuestros compromisos y acuerdos con los clientes, asegurándonos de su satisfacción con los resultados.
+
 _Transparencia_: Mantenemos una comunicación clara y honesta con nuestros clientes sobre procesos, tiempos y costos.
+
 _Excelencia técnica_: Contamos con empleados altamente calificados que garantizan soluciones de alta calidad, con disponibilidad constante y viabilidad técnica en cada proyecto.
+
 _Seguridad_: Garantizamos confidencialidad total sobre la información de nuestros clientes.
