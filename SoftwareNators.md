@@ -13,7 +13,7 @@ Somos SoftwareNators, una empresa 100% chihuahuense dedicada al desarrollo y sop
 
 ## VISIÓN 2029:
 
-Ser la empresa de software con mayor nivel de confianza entre al menos 20 empresas del estado, construyendo relaciones sólidas y transparentes con nuestros clientes. Generamos vínculos estratégicos con empresas medianas y grandes que impulsen nuestra proyección y posicionamiento en el mercado. Para 2029, aspiramos a crecer un 500% como organización, consolidando un equipo de 50 colaboradores altamente capacitados, comprometidos con la innovación, la calidad y el desarrollo de soluciones tecnológicas que generen valor real y sostenible.
+Somos la empresa de software con mayor nivel de confianza entre al menos 20 empresas del estado, construyendo relaciones sólidas y transparentes con nuestros clientes. Generamos vínculos estratégicos con empresas medianas y grandes que impulsen nuestra proyección y posicionamiento en el mercado. Para 2029, aspiramos a crecer un 500% como organización, consolidando un equipo de 50 colaboradores altamente capacitados, comprometidos con la innovación, la calidad y el desarrollo de soluciones tecnológicas que generen valor real y sostenible.
 
 
 ## VALORES:
