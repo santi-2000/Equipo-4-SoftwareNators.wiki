@@ -3,7 +3,7 @@
 * Nadia Soto – A01563655
 * Santiago Estrada – A01569193
 * Amada García – A01569104
-* Ismael Valenzuela –
+* Ismael Valenzuela – A01562867
 
 
 
