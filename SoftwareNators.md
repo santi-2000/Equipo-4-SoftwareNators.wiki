@@ -31,13 +31,28 @@ Seguridad: Garantizamos confidencialidad y protección total de la información 
 SoftwareNators — Solución para Cliente
 │
 ├── Gestión
-│   └── Santiago Estrada — Admin. de Proyectos: Planifica cronograma, gestiona riesgos, facilita la comunicación interna y externa, y asegura el cumplimiento de entregables.
+
+│   └── Santiago Estrada — Admin. de Proyectos
+
 │
+
 ├── Técnico
-│   └── Ismael Valenzuela — Arq. de Software / Tech Lead: Define la arquitectura del sistema, toma decisiones tecnológicas, revisa el código y guía la implementación técnica.
+
+│   └── Ismael Valenzuela — Arq. de Software / Tech Lead
+
 │
+
 ├── Requerimientos
-│   └── Amada García — Ing. de Requerimientos: Documenta y valida requerimientos funcionales y no funcionales del sistema. Conecta al cliente con el equipo de desarrollo, asegurando que lo que se construye responde a la necesidad real.
+
+│   └── Amada García — Ing. de Requerimientos
+
 │
+
 └── Calidad
-    └── Nadia Soto — Ing. de Calidad: Define y ejecuta el plan de pruebas del sistema, verificando que cada funcionalidad cumpla los criterios de aceptación.
+
+    └── Nadia Soto — Ing. de Calidad
+
+* Admin. de Proyectos: Planifica cronograma, gestiona riesgos, facilita la comunicación interna y externa, y asegura el cumplimiento de entregables.
+* Arq. de Software / Tech Lead: Define la arquitectura del sistema, toma decisiones tecnológicas, revisa el código y guía la implementación técnica.
+* Ing. de Requerimientos: Documenta y valida requerimientos funcionales y no funcionales del sistema. Conecta al cliente con el equipo de desarrollo, asegurando que lo que se construye responde a la necesidad real.
+* Ing. de Calidad: Define y ejecuta el plan de pruebas del sistema, verificando que cada funcionalidad cumpla los criterios de aceptación.
