@@ -28,29 +28,19 @@ Seguridad: Garantizamos confidencialidad y protección total de la información 
 
 ## Estructura de la empresa
 
-SoftwareNators — Solución para Cliente
-│
-├── Gestión
-
-│   └── Santiago Estrada — Admin. de Proyectos
-
-│
-
-├── Técnico
-
-│   └── Ismael Valenzuela — Arq. de Software / Tech Lead
-
-│
-
-├── Requerimientos
-
-│   └── Amada García — Ing. de Requerimientos
-
-│
-
-└── Calidad
-
-    └── Nadia Soto — Ing. de Calidad
+`SoftwareNators — Solución para Cliente`
+`│`
+`├── Gestión`
+`│   └── Santiago Estrada — Admin. de Proyectos`
+`│`
+`├── Técnico`
+`│   └── Ismael Valenzuela — Arq. de Software / Tech Lead`
+`│`
+`├── Requerimientos`
+`│   └── Amada García — Ing. de Requerimientos`
+`│`
+`└── Calidad`
+    `└── Nadia Soto — Ing. de Calidad`
 
 * Admin. de Proyectos: Planifica cronograma, gestiona riesgos, facilita la comunicación interna y externa, y asegura el cumplimiento de entregables.
 * Arq. de Software / Tech Lead: Define la arquitectura del sistema, toma decisiones tecnológicas, revisa el código y guía la implementación técnica.
