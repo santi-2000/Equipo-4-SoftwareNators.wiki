@@ -25,3 +25,19 @@ Transparencia: Mantenemos una comunicación clara y honesta sobre procesos, tiem
 Excelencia técnica: Contamos con talento altamente calificado que garantiza soluciones de alta calidad y viabilidad técnica en cada proyecto.
 
 Seguridad: Garantizamos confidencialidad y protección total de la información de nuestros clientes.
+
+## Estructura de la empresa
+
+SoftwareNators — Solución para Cliente
+│
+├── Gestión
+│   └── Santiago Estrada — Admin. de Proyectos: Planifica cronograma, gestiona riesgos, facilita la comunicación interna y externa, y asegura el cumplimiento de entregables.
+│
+├── Técnico
+│   └── Ismael Valenzuela — Arq. de Software / Tech Lead: Define la arquitectura del sistema, toma decisiones tecnológicas, revisa el código y guía la implementación técnica.
+│
+├── Requerimientos
+│   └── Amada García — Ing. de Requerimientos: Documenta y valida requerimientos funcionales y no funcionales del sistema. Conecta al cliente con el equipo de desarrollo, asegurando que lo que se construye responde a la necesidad real.
+│
+└── Calidad
+    └── Nadia Soto — Ing. de Calidad: Define y ejecuta el plan de pruebas del sistema, verificando que cada funcionalidad cumpla los criterios de aceptación.
